@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Web Module</title>
+    <link rel="stylesheet" href="formstyle.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Mokaya Tech Hub Portal</h1>
+        <p>Student Admission Web Module</p>
+    </header>
+
+    <main>
+        <section>
+            <article>
+                <h2>PRACTICAL ASSESSMENT 2</h2>
+                <p class="form-instruction">Please fill out the registration form below with accurate details.</p>
+                
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required value="Martin mokaya">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required value="martinmokaya444@gmail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="radio-group">
+                            <label><input type="radio" id="male" name="gender" value="Male" checked required> Male</label>
+                            <label><input type="radio" id="female" name="gender" value="Female"> Female</label>
+                            <label><input type="radio" id="other" name="gender" value="Other"> Other</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Course Selection</label>
+                        <select id="course" name="course" required>
+                            <option value="Web Design" selected>Web Design</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Software Development">Software Development</option>
+                            <option value="Information Technology">Information Technology</option>
+                            <option value="Database Management">Database Management System</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" id="submitBtn">Submit Application</button>
+                </form>
+                
+                <div id="messageBox" class="hidden"></div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mokaya Tech Hub and Sons. All rights reserved.</p>
+    </footer>
+
+    <script src="formhandler.js"></script>
+</body>
+</html>
